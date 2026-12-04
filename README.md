@@ -32,7 +32,7 @@ The AI Agent Platform provides a compact but complete foundation for building ag
 
 | Category | Technologies |
 |---|---|
-| Language | Python 3.11+ |
+| Language | Python 3.14 |
 | API | FastAPI, Uvicorn |
 | Data | PostgreSQL, Redis, SQLAlchemy, asyncpg |
 | Validation | Pydantic |
